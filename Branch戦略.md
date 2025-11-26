@@ -3,12 +3,40 @@
 <img width="1000" height="469" alt="image" src="https://github.com/user-attachments/assets/780ee2ab-9ca5-4cf8-b41b-dcb7f0d7d74f" />
 
 
-# 各ブランチ
+# 各ブランチの役割
 
 - main
- デフォルトブランチ、常にデプロイメント可能な状態で維持する。
-- feature/(Issue番号)-XXX
- 機能開発ブランチ、イシュー番号を先頭につける。
-  - 例）feature/12-login
 
+デフォルトブランチ  
+常にデプロイメント可能な状態で維持する。  
+
+- feature/(Issue番号)-XXX
+
+機能開発ブランチ  
+イシュー番号を先頭につける。  
+
+例）feature/12-login
+
+- docs/(Issue番号)-XXX
+
+ドキュメント作成ブランチ  
+WikiやREADMEにドキュメントを記載するためのブランチ  
+
+- bugfix/(Issue番号)-XXX
+
+バグ対応ブランチ  
+バグ報告があった時にそれの対応のために作る
+
+# 新しいIssueの取り組み方
+
+1. 取り組むIssueを探す 
+1. ProjcetsタブからIn Progressに移す
+1. 自分のPC上にて、メインブランチに移る　(`git checkout main`)
+1. メインブランチを更新する（`git pull origin main`）
+1. 作業用ブランチを作る（`git checkout -b feature/00-login`）
+1. 開発！
+1. プッシュ（`git push origin feature/00-login`）
+1. プルリクエストを作成する
+1. 誰かがレビューする
+1. マージ！お疲れ様でした。
 
